@@ -487,6 +487,11 @@ figure img, figure video {
   background: var(--bg-elevated-2);
   box-shadow: var(--shadow);
 }
+/* A phone screen at close to its real size, with the caption beside or below it. */
+.figure--phone img { max-width: 18rem; border-radius: 2rem; }
+@media (min-width: 640px) {
+  .figure--phone { flex-direction: row; align-items: center; gap: var(--space-4); }
+}
 figcaption {
   font-size: 0.95rem;
   line-height: 1.6;
