@@ -4,7 +4,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body { min-height: 100svh; }
 img, picture, video { display: block; max-width: 100%; }
-img { height: auto; }
+img, video { height: auto; }
 input, button, textarea, select { font: inherit; color: inherit; }
 a { color: inherit; }
 ul[class], ol[class] { list-style: none; padding: 0; }
@@ -465,6 +465,8 @@ main, .site-footer { position: relative; z-index: 1; }
   margin-top: var(--space-4);
 }
 .figure-grid > figure:first-child { grid-column: 1 / -1; }
+/* A last shot left without a partner takes the full row instead of leaving a gap. */
+.figure-grid > figure:last-child:nth-child(even) { grid-column: 1 / -1; }
 .figure-grid.figure-grid--single { grid-template-columns: 1fr; max-width: 50rem; }
 .figure-grid.figure-grid--single > figure:first-child { grid-column: auto; }
 
